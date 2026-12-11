@@ -15,7 +15,7 @@ function content(lang: Lang): CaseContent {
   const beforeAfter = (
     <Frame className="cols-2" caption={es ? "Antes, cada sección tenía su propio estilo: un hero amarillo, un collage, una franja azul y bloques negros. Ahora todo vive sobre el mismo fondo cálido y el color lo pone el arte de cada lanzamiento." : "Before, each section had its own style: a yellow hero, a collage, a blue band and black blocks. Now everything sits on the same warm ground and the color comes from each release's art."}>
       <Pane label={es ? "antes · la web anterior" : "before · the previous site"}><Img src="before.webp" alt={es ? "La web anterior completa: hero amarillo, collage del álbum, franja azul, live in, recursos y devocionales en negro" : "The previous site in full: yellow hero, album collage, blue band, live in, resources and devotionals on black"} /></Pane>
-      <Pane accent label={es ? "después · cdvmusica.com" : "after · cdvmusica.com"}><Img src="after.webp" alt={es ? "La web nueva completa: video, nuevo lanzamiento, recursos, frase, devocionales y footer" : "The new site in full: video, latest release, resources, a statement, devotionals and footer"} /></Pane>
+      <Pane accent label={es ? "después · concepto en Figma" : "after · Figma concept"}><Img src="after.webp" alt={es ? "El home nuevo completo: banner, último lanzamiento, recursos, frase, live in, devocionales y footer" : "The new home in full: banner, latest release, resources, a statement, live in, devotionals and footer"} /></Pane>
     </Frame>
   );
 
@@ -27,7 +27,7 @@ function content(lang: Lang): CaseContent {
 
   const catalog = (
     <Frame className="cols-2" caption={es ? "Un catálogo con buscador y filtros por formato. El álbum se exploró como un panel lateral para no perder el catálogo; en la web quedó como su propia página." : "A catalog with search and filters by format. The album was explored as a side panel so the catalog stays in view; on the live site it became its own page."}>
-      <Pane label={es ? "recursos · en vivo" : "resources · live"}><Img src="recursos.webp" alt={es ? "Recursos: buscador, filtros por todos, álbumes, ep, singles y canciones, y portadas" : "Resources: search, filters for all, albums, EP, singles and songs, and covers"} /></Pane>
+      <Pane label={es ? "catálogo de música · concepto" : "music catalog · concept"}><Img src="recursos.webp" alt={es ? "Música: buscador, filtros por todos, álbumes, ep, singles y playlist, y portadas" : "Music: search, filters for all, albums, EP, singles and playlist, and covers"} /></Pane>
       <Pane label={es ? "panel del álbum · concepto" : "album panel · concept"}><Img src="panel.webp" alt={es ? "Panel lateral del álbum Alegría de vivir con plataformas y canciones con recursos" : "Side panel for the album Alegría de vivir with platforms and songs with resources"} /></Pane>
     </Frame>
   );
@@ -40,9 +40,9 @@ function content(lang: Lang): CaseContent {
   );
 
   const live = (
-    <Frame className="cols-2" caption={es ? "En vivo: cada álbum enlaza a Spotify, YouTube y Apple Music, y cada devocional acompaña un lanzamiento, día por día." : "Live: every album links to Spotify, YouTube and Apple Music, and every devotional goes with a release, day by day."}>
-      <Pane label={es ? "álbum" : "album"}><Img src="album.webp" alt={es ? "Página del álbum Live in Vol. II con plataformas y lista de canciones" : "Album page for Live in Vol. II with platforms and the song list"} /></Pane>
-      <Pane label={es ? "devocional" : "devotional"}><Img src="devocional.webp" alt={es ? "Devocional Con nosotros: seis días, enlace a YouVersion y el texto del día 1" : "Devotional Con nosotros: six days, a YouVersion link and day 1's text"} /></Pane>
+    <Frame className="cols-2" caption={es ? "En las plantillas, cada álbum enlaza a Spotify, YouTube y Apple Music, y cada devocional acompaña un lanzamiento, día por día." : "In the templates, every album links to Spotify, YouTube and Apple Music, and every devotional goes with a release, day by day."}>
+      <Pane label={es ? "álbum" : "album"}><Img src="album.webp" alt={es ? "Página del álbum Live in Vol. I con plataformas y lista de canciones" : "Album page for Live in Vol. I with platforms and the song list"} /></Pane>
+      <Pane label={es ? "devocional" : "devotional"}><Img src="devocional.webp" alt={es ? "Devocional Tetelestai: lista de días, enlace a YouVersion y el texto del día 1" : "Devotional Tetelestai: the list of days, a YouVersion link and day 1's text"} /></Pane>
     </Frame>
   );
 
